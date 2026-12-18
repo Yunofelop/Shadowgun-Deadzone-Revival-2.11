@@ -27,6 +27,6 @@ Note the mode, map, bot count, difficulty, and whether **Match doesn't end** was
 
 ## Status and credits
 
-This private repository is a personal backup of the playable Windows x64 build, not a public release. The archive is stored in the repository’s Releases section. Download it from there, extract it into a folder, and run the executable from that folder. The checksum listed with the archive lets you verify the download. The backup excludes logs, local profiles, and editor caches.
+The archive is stored in the repository’s Releases section. Download it from there, extract it into a folder, and run the executable from that folder. The checksum listed with the archive lets you verify the download. The backup excludes logs, local profiles, and editor caches.
 
 The original *Shadowgun: DeadZone* and Game Master’s Kit were created by MADFINGER Games. Revival is an independent, non-commercial fan project, not an official release. Original game assets and trademarks belong to their respective rights holders.
