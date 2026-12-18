@@ -19,6 +19,8 @@ Turn on **Match doesn't end** in the match setup menu. In Deathmatch, kills stil
 
 ## Starting a match
 
+Download the Windows x64 build from [GitHub Releases](https://github.com/Yunofelop/Shadowgun-Deadzone-Revival-2.11/releases). Extract the ZIP before launching the game.
+
 If you already have the local Windows build, launch `Shadowgun Deadzone Revived 2.11.exe`, choose a mode, and select a map, bot count, and difficulty. Check the match limit options and press **Start**. In Zone Control, pick a team before your first spawn.
 
 ## Reporting a bug
