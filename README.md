@@ -23,7 +23,7 @@ Download the Windows x64 build from [GitHub Releases](https://github.com/Yunofel
 
 If you already have the local Windows build, launch `Shadowgun Deadzone Revived 2.11.exe`, choose a mode, and select a map, bot count, and difficulty. Check the match limit options and press **Start**. In Zone Control, pick a team before your first spawn.
 
-If your build has a **Player Name** field in the offline match setup, you can set your local player name there. The game remembers it between launches.
+To change your local player name, click your name in the top-left corner of the main menu. Edit **Nickname** and click **OK** to save it for future launches.
 
 ## Reporting a bug
 
