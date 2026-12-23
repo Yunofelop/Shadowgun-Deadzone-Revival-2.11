@@ -23,6 +23,8 @@ Download the Windows x64 build from [GitHub Releases](https://github.com/Yunofel
 
 If you already have the local Windows build, launch `Shadowgun Deadzone Revived 2.11.exe`, choose a mode, and select a map, bot count, and difficulty. Check the match limit options and press **Start**. In Zone Control, pick a team before your first spawn.
 
+If your build has a **Player Name** field in the offline match setup, you can set your local player name there. The game remembers it between launches.
+
 ## Reporting a bug
 
 Note the mode, map, bot count, difficulty, and whether **Match doesn't end** was on. Include what you expected, what happened, and the steps that reproduce it. A short clip is particularly useful for bots getting stuck or a character animation breaking.
